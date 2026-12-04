@@ -206,7 +206,7 @@ export default function KidsAnnualLandingPage() {
               <div className="rounded-2xl border border-navy-primary/15 bg-navy-primary/5 p-5">
                 <p className="text-sm font-black uppercase tracking-[0.14em] text-navy-primary">Formule Standard</p>
                 <p className="mt-2 text-3xl font-black">2h par semaine</p>
-                <p className="mt-2 text-sm leading-6 text-gray-600">Un rythme régulier, en plus de l&apos;école, de 6 à 17 ans.</p>
+                <p className="mt-2 text-sm leading-6 text-gray-600">Un rythme régulier, en plus de l&apos;école, de 4 à 17 ans.</p>
               </div>
             </div>
           </div>
