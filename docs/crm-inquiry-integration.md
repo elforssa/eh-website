@@ -40,6 +40,7 @@ The server validates canonical answers and sends only the CRM contract.
 | Contact | `general_contact_v1` | Visitor's selected interest |
 | Summer Camp | `campaign_parent_lead_v1` | `Camp d'été` |
 | Mise à niveau | `campaign_parent_lead_v1` | `Cours de mise à niveau` |
+| Enfants annuel (`/cours-anglais-enfants`) | `campaign_parent_lead_v1` | `Anglais annuel enfants 2027` |
 | Online English | `campaign_adult_lead_v1` | Visitor's selected format |
 
 `general_contact_v1` uses contact name and a valid phone or email, with an
