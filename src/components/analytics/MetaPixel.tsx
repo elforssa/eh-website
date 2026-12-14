@@ -9,7 +9,8 @@ const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
 
 // Routes where the pixel must not load at all (no PageView either).
 // /enquete, /enquete-adultes: one-time surveys, kept out of Meta retargeting audiences.
-const pixelDisabledPaths = new Set(["/enquete", "/enquete-adultes"]);
+// /teacher-availability: internal staff form, not marketing traffic.
+const pixelDisabledPaths = new Set(["/enquete", "/enquete-adultes", "/teacher-availability"]);
 
 export function MetaPixel() {
   const pathname = usePathname();
